@@ -1,0 +1,621 @@
+{
+ "policies": {
+  "cpu_heavy": {
+   "fcfs": {
+    "tat": 200.83,
+    "wait": 143.33,
+    "resp": 143.33,
+    "makespan": 345.0,
+    "util": 100.0,
+    "thr": 0.0174,
+    "cs": 5,
+    "short_wait": null,
+    "short_resp": null
+   },
+   "sjf": {
+    "tat": 180.0,
+    "wait": 122.5,
+    "resp": 122.5,
+    "makespan": 345.0,
+    "util": 100.0,
+    "thr": 0.0174,
+    "cs": 5,
+    "short_wait": null,
+    "short_resp": null
+   },
+   "srtf": {
+    "tat": 174.33,
+    "wait": 116.83,
+    "resp": 94.33,
+    "makespan": 345.0,
+    "util": 100.0,
+    "thr": 0.0174,
+    "cs": 6,
+    "short_wait": null,
+    "short_resp": null
+   },
+   "prio": {
+    "tat": 205.33,
+    "wait": 147.83,
+    "resp": 104.83,
+    "makespan": 345.0,
+    "util": 100.0,
+    "thr": 0.0174,
+    "cs": 12,
+    "short_wait": null,
+    "short_resp": null
+   },
+   "rr": {
+    "tat": 293.17,
+    "wait": 235.67,
+    "resp": 7.67,
+    "makespan": 345.0,
+    "util": 100.0,
+    "thr": 0.0174,
+    "cs": 86,
+    "short_wait": null,
+    "short_resp": null
+   }
+  },
+  "mixed": {
+   "fcfs": {
+    "tat": 113.07,
+    "wait": 99.93,
+    "resp": 99.93,
+    "makespan": 184.0,
+    "util": 100.0,
+    "thr": 0.0761,
+    "cs": 13,
+    "short_wait": 108.875,
+    "short_resp": 108.875
+   },
+   "sjf": {
+    "tat": 71.21,
+    "wait": 58.07,
+    "resp": 58.07,
+    "makespan": 184.0,
+    "util": 100.0,
+    "thr": 0.0761,
+    "cs": 13,
+    "short_wait": 45.875,
+    "short_resp": 45.875
+   },
+   "srtf": {
+    "tat": 37.43,
+    "wait": 24.29,
+    "resp": 12.43,
+    "makespan": 184.0,
+    "util": 100.0,
+    "thr": 0.0761,
+    "cs": 18,
+    "short_wait": 0.5,
+    "short_resp": 0.375
+   },
+   "prio": {
+    "tat": 95.21,
+    "wait": 82.07,
+    "resp": 50.43,
+    "makespan": 184.0,
+    "util": 100.0,
+    "thr": 0.0761,
+    "cs": 21,
+    "short_wait": 72.875,
+    "short_resp": 38.125
+   },
+   "rr": {
+    "tat": 68.5,
+    "wait": 55.36,
+    "resp": 16.14,
+    "makespan": 184.0,
+    "util": 100.0,
+    "thr": 0.0761,
+    "cs": 48,
+    "short_wait": 20.375,
+    "short_resp": 17.125
+   }
+  },
+  "many_short": {
+   "fcfs": {
+    "tat": 52.77,
+    "wait": 49.98,
+    "resp": 49.98,
+    "makespan": 167.0,
+    "util": 100.0,
+    "thr": 0.3593,
+    "cs": 59,
+    "short_wait": 11.85,
+    "short_resp": 11.85
+   },
+   "sjf": {
+    "tat": 36.77,
+    "wait": 33.98,
+    "resp": 33.98,
+    "makespan": 167.0,
+    "util": 100.0,
+    "thr": 0.3593,
+    "cs": 59,
+    "short_wait": 25.7,
+    "short_resp": 25.7
+   },
+   "srtf": {
+    "tat": 36.7,
+    "wait": 33.92,
+    "resp": 33.82,
+    "makespan": 167.0,
+    "util": 100.0,
+    "thr": 0.3593,
+    "cs": 60,
+    "short_wait": 25.5,
+    "short_resp": 25.2
+   },
+   "prio": {
+    "tat": 53.5,
+    "wait": 50.72,
+    "resp": 50.23,
+    "makespan": 167.0,
+    "util": 100.0,
+    "thr": 0.3593,
+    "cs": 64,
+    "short_wait": 14.05,
+    "short_resp": 12.6
+   },
+   "rr": {
+    "tat": 60.1,
+    "wait": 57.32,
+    "resp": 46.27,
+    "makespan": 167.0,
+    "util": 100.0,
+    "thr": 0.3593,
+    "cs": 73,
+    "short_wait": 22.95,
+    "short_resp": 10.75
+   }
+  }
+ },
+ "policies_rt": {
+  "fcfs": {
+   "tat": 52.0,
+   "wait": 38.86,
+   "resp": 38.41,
+   "makespan": 100.61,
+   "util": 91.4,
+   "thr": 0.1391,
+   "cs": 12
+  },
+  "sjf": {
+   "tat": 27.85,
+   "wait": 14.71,
+   "resp": 14.22,
+   "makespan": 104.4,
+   "util": 88.1,
+   "thr": 0.1341,
+   "cs": 12
+  },
+  "srtf": {
+   "tat": 23.26,
+   "wait": 10.11,
+   "resp": 0.86,
+   "makespan": 113.82,
+   "util": 80.8,
+   "thr": 0.123,
+   "cs": 22
+  },
+  "prio": {
+   "tat": 37.9,
+   "wait": 24.76,
+   "resp": 14.65,
+   "makespan": 99.06,
+   "util": 92.9,
+   "thr": 0.1413,
+   "cs": 32
+  },
+  "rr": {
+   "tat": 34.27,
+   "wait": 21.13,
+   "resp": 5.61,
+   "makespan": 102.31,
+   "util": 89.9,
+   "thr": 0.1368,
+   "cs": 47
+  }
+ },
+ "convoy": {
+  "fcfs": 17.0,
+  "sjf": 3.0,
+  "rr": 5.67,
+  "fcfs_reordered": 3.0
+ },
+ "starvation": {
+  "0": {
+   "low_wait": 80.0,
+   "low_resp": 80.0,
+   "avg_wait": 15.45,
+   "cs": 10
+  },
+  "1": {
+   "low_wait": 9.0,
+   "low_resp": 9.0,
+   "avg_wait": 17.27,
+   "cs": 12
+  },
+  "2": {
+   "low_wait": 18.0,
+   "low_resp": 18.0,
+   "avg_wait": 17.09,
+   "cs": 11
+  },
+  "5": {
+   "low_wait": 45.0,
+   "low_resp": 45.0,
+   "avg_wait": 16.91,
+   "cs": 13
+  },
+  "10": {
+   "low_wait": 80.0,
+   "low_resp": 80.0,
+   "avg_wait": 15.45,
+   "cs": 10
+  }
+ },
+ "quantum": {
+  "mixed": {
+   "1": {
+    "wait": 52.0,
+    "resp": 4.36,
+    "tat": 65.14,
+    "cs": 175,
+    "wait_cs1": 123.57,
+    "util_cs1": 51.3
+   },
+   "2": {
+    "wait": 52.71,
+    "resp": 8.57,
+    "tat": 65.86,
+    "cs": 91,
+    "wait_cs1": 89.64,
+    "util_cs1": 66.9
+   },
+   "4": {
+    "wait": 55.36,
+    "resp": 16.14,
+    "tat": 68.5,
+    "cs": 48,
+    "wait_cs1": 75.64,
+    "util_cs1": 79.3
+   },
+   "8": {
+    "wait": 63.07,
+    "resp": 28.29,
+    "tat": 76.21,
+    "cs": 30,
+    "wait_cs1": 76.86,
+    "util_cs1": 86.0
+   },
+   "16": {
+    "wait": 71.14,
+    "resp": 46.5,
+    "tat": 84.29,
+    "cs": 20,
+    "wait_cs1": 81.21,
+    "util_cs1": 90.2
+   }
+  },
+  "many_short": {
+   "1": {
+    "wait": 62.57,
+    "resp": 19.38,
+    "tat": 65.35,
+    "cs": 166,
+    "wait_cs1": 158.75,
+    "util_cs1": 50.2
+   },
+   "2": {
+    "wait": 60.48,
+    "resp": 32.85,
+    "tat": 63.27,
+    "cs": 102,
+    "wait_cs1": 116.05,
+    "util_cs1": 62.1
+   },
+   "4": {
+    "wait": 57.32,
+    "resp": 46.27,
+    "tat": 60.1,
+    "cs": 73,
+    "wait_cs1": 94.45,
+    "util_cs1": 69.6
+   },
+   "8": {
+    "wait": 49.98,
+    "resp": 49.98,
+    "tat": 52.77,
+    "cs": 59,
+    "wait_cs1": 79.48,
+    "util_cs1": 73.9
+   },
+   "16": {
+    "wait": 49.98,
+    "resp": 49.98,
+    "tat": 52.77,
+    "cs": 59,
+    "wait_cs1": 79.48,
+    "util_cs1": 73.9
+   }
+  },
+  "cpu_heavy": {
+   "1": {
+    "wait": 234.5,
+    "resp": 1.67,
+    "tat": 292.0,
+    "cs": 335,
+    "wait_cs1": 527.33,
+    "util_cs1": 50.8
+   },
+   "2": {
+    "wait": 233.67,
+    "resp": 3.33,
+    "tat": 291.17,
+    "cs": 168,
+    "wait_cs1": 380.5,
+    "util_cs1": 67.3
+   },
+   "4": {
+    "wait": 235.67,
+    "resp": 7.67,
+    "tat": 293.17,
+    "cs": 86,
+    "wait_cs1": 310.17,
+    "util_cs1": 80.0
+   },
+   "8": {
+    "wait": 235.0,
+    "resp": 16.33,
+    "tat": 292.5,
+    "cs": 44,
+    "wait_cs1": 272.33,
+    "util_cs1": 88.7
+   },
+   "16": {
+    "wait": 233.83,
+    "resp": 35.0,
+    "tat": 291.33,
+    "cs": 23,
+    "wait_cs1": 252.67,
+    "util_cs1": 93.8
+   }
+  }
+ },
+ "cpus": {
+  "1": {
+   "tat": 306.11,
+   "wait": 248.61,
+   "resp": 8.33,
+   "makespan": 359.85,
+   "util": 95.9,
+   "thr": 0.0167,
+   "cs": 86
+  },
+  "2": {
+   "tat": 151.92,
+   "wait": 94.42,
+   "resp": 2.48,
+   "makespan": 184.92,
+   "util": 93.3,
+   "thr": 0.0324,
+   "cs": 77
+  },
+  "4": {
+   "tat": 79.81,
+   "wait": 22.31,
+   "resp": 0.08,
+   "makespan": 107.62,
+   "util": 80.1,
+   "thr": 0.0558,
+   "cs": 62
+  }
+ },
+ "parstats": {
+  "raw": "\n=== Part B4: parallel statistics over 1000000 waiting-time samples (x20 passes, best of 5) ===\nsum=10005844.8  avg=10.006  min=0.0000  max=140.995  stddev=10.018\nmeasured serial fraction (generation + merge) S_meas = 0.224\nthreads    total(s)   parallel   speedup     Amdahl S(KarpFlatt)\n1            0.0383     0.0297      1.00       1.00            -\n2            0.0227     0.0150      1.69       1.63        0.186\n4            0.0229     0.0150      1.67       2.39        0.463\n",
+  "rows": [
+   {
+    "p": 1,
+    "total": 0.0383,
+    "par": 0.0297,
+    "sp": 1.0,
+    "amdahl": 1.0,
+    "kf": "-"
+   },
+   {
+    "p": 2,
+    "total": 0.0227,
+    "par": 0.015,
+    "sp": 1.69,
+    "amdahl": 1.63,
+    "kf": "0.186"
+   },
+   {
+    "p": 4,
+    "total": 0.0229,
+    "par": 0.015,
+    "sp": 1.67,
+    "amdahl": 2.39,
+    "kf": "0.463"
+   }
+  ],
+  "s_meas": 0.224
+ },
+ "nproc": 2,
+ "race": [
+  {
+   "mode": "unsafe",
+   "total": 1986076,
+   "lost": 2013924,
+   "time": 0.0081
+  },
+  {
+   "mode": "mutex",
+   "total": 4000000,
+   "lost": 0,
+   "time": 0.3096
+  },
+  {
+   "mode": "atomic",
+   "total": 4000000,
+   "lost": 0,
+   "time": 0.059
+  },
+  {
+   "mode": "unsafe",
+   "total": 2661237,
+   "lost": 1338763,
+   "time": 0.0072
+  },
+  {
+   "mode": "mutex",
+   "total": 4000000,
+   "lost": 0,
+   "time": 0.3385
+  },
+  {
+   "mode": "atomic",
+   "total": 4000000,
+   "lost": 0,
+   "time": 0.0615
+  },
+  {
+   "mode": "unsafe",
+   "total": 1811934,
+   "lost": 2188066,
+   "time": 0.0077
+  },
+  {
+   "mode": "mutex",
+   "total": 4000000,
+   "lost": 0,
+   "time": 0.3699
+  },
+  {
+   "mode": "atomic",
+   "total": 4000000,
+   "lost": 0,
+   "time": 0.0604
+  }
+ ],
+ "bbuf": [
+  {
+   "impl": "sem",
+   "size": 1,
+   "case": "fast producer / slow consumer",
+   "time": 0.204,
+   "pb": 399,
+   "cb": 4
+  },
+  {
+   "impl": "sem",
+   "size": 1,
+   "case": "slow producer / fast consumer",
+   "time": 0.207,
+   "pb": 0,
+   "cb": 400
+  },
+  {
+   "impl": "sem",
+   "size": 1,
+   "case": "equal speed (both 500 us)",
+   "time": 0.213,
+   "pb": 16,
+   "cb": 25
+  },
+  {
+   "impl": "sem",
+   "size": 8,
+   "case": "fast producer / slow consumer",
+   "time": 0.205,
+   "pb": 392,
+   "cb": 1
+  },
+  {
+   "impl": "sem",
+   "size": 8,
+   "case": "slow producer / fast consumer",
+   "time": 0.206,
+   "pb": 0,
+   "cb": 399
+  },
+  {
+   "impl": "sem",
+   "size": 8,
+   "case": "equal speed (both 500 us)",
+   "time": 0.202,
+   "pb": 0,
+   "cb": 1
+  },
+  {
+   "impl": "cv",
+   "size": 1,
+   "case": "fast producer / slow consumer",
+   "time": 0.211,
+   "pb": 399,
+   "cb": 0
+  },
+  {
+   "impl": "cv",
+   "size": 1,
+   "case": "slow producer / fast consumer",
+   "time": 0.204,
+   "pb": 0,
+   "cb": 400
+  },
+  {
+   "impl": "cv",
+   "size": 1,
+   "case": "equal speed (both 500 us)",
+   "time": 0.205,
+   "pb": 2,
+   "cb": 2
+  },
+  {
+   "impl": "cv",
+   "size": 8,
+   "case": "fast producer / slow consumer",
+   "time": 0.207,
+   "pb": 388,
+   "cb": 1
+  },
+  {
+   "impl": "cv",
+   "size": 8,
+   "case": "slow producer / fast consumer",
+   "time": 0.206,
+   "pb": 0,
+   "cb": 400
+  },
+  {
+   "impl": "cv",
+   "size": 8,
+   "case": "equal speed (both 500 us)",
+   "time": 0.202,
+   "pb": 0,
+   "cb": 4
+  }
+ ],
+ "bbuf_swap": {
+  "rc": 3,
+  "out": "watchdog: no progress for 3 s -> DEADLOCK (produced=2 consumed=0, buffer full, producer holds the mutex while waiting on 'empty')"
+ },
+ "rw": "=== Part 1: two monitors, short reads ===\n[short] shared table: 130 writes, writer wait max=258 us total=258 us\n[short] makespan: makespan=98.69\n[monitor 26550] done: 12 reads, max wait for read lock 0.0 ms\n[monitor 26552] done: 12 reads, max wait for read lock 0.0 ms\n[monitor 26550] read#1 t=18.4 finished=4/14 cs=10 writes=47 writer-max-wait=0us reader-wait=0.0ms\n[monitor 26550] read#2 t=18.4 finished=4/14 cs=10 writes=47 writer-max-wait=0us reader-wait=0.0ms\n[monitor 26550] read#3 t=18.4 finished=4/14 cs=10 writes=47 writer-max-wait=0us reader-wait=0.0ms\n\n=== Part 2: overlapping long reads, reader-preference lock (writer starves) ===\n[readerpref] shared table: 130 writes, writer wait max=3740642 us total=3740642 us\n[readerpref] makespan: makespan=473.11\n[monitor 26577] done: 12 reads, max wait for read lock 0.0 ms\n[monitor 26579] done: 12 reads, max wait for read lock 0.0 ms\n\n=== Part 3: same readers, --writer-pref (fix) ===\n[writerpref] shared table: 130 writes, writer wait max=300908 us total=5019736 us\n[writerpref] makespan: makespan=582.78\n[monitor 26603] done: 12 reads, max wait for read lock 300.4 ms\n[monitor 26605] done: 12 reads, max wait for read lock 600.6 ms\n",
+ "dining": {
+  "naive": {
+   "rc": 3,
+   "out": "D4 dining philosophers: 5 devices, 5 copy jobs, strategy=naive, 5 s\nwatchdog: no progress for 3 s -> DEADLOCK. Each job holds one device and waits for its neighbour's:\n  job 0 holds D0, waits for D1\n  job 1 holds D1, waits for D2\n  job 2 holds D2, waits for D3\n  job 3 holds D3, waits for D4\n  job 4 holds D4, waits for D0"
+  },
+  "order": {
+   "rc": 0,
+   "out": "D4 dining philosophers: 5 devices, 5 copy jobs, strategy=resource-ordering, 5 s\ncopies per job: J0=2065 J1=4087 J2=4099 J3=4186 J4=2069  total=16506  -> no deadlock"
+  },
+  "limit": {
+   "rc": 0,
+   "out": "D4 dining philosophers: 5 devices, 5 copy jobs, strategy=semaphore(max 4), 5 s\ncopies per job: J0=3342 J1=3340 J2=3344 J3=3344 J4=3341  total=16711  -> no deadlock"
+  }
+ }
+}

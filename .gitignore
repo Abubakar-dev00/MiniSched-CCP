@@ -1,0 +1,14 @@
+# build outputs
+minisched
+jobproc
+monitor
+submit
+parstats
+racelab
+bbtest
+dining
+build-tsan/
+tests/out/
+docs/source/readme.md
+__pycache__/
+*.o
